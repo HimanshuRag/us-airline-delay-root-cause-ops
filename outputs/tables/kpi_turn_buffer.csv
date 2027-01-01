@@ -1,0 +1,6 @@
+turn_bucket,turns,late_inbound_turns,d15_pct_after_on_time_inbound,d15_pct_after_late_inbound,avg_inbound_delay_min,avg_outbound_dep_delay_min,pass_through_pct
+1: <=35 min,559334,108370,20.85,95.5,56.1,71.4,127.3
+2: 36-45 min,1089279,224979,14.85,91.73,52.2,60.4,115.6
+3: 46-60 min,1311348,251794,10.27,83.5,56.8,61.1,107.5
+4: 61-90 min,1409622,256223,9.8,67.61,54.1,48.3,89.4
+5: 91-240 min,472843,130440,10.53,41.28,76.8,32.4,42.2

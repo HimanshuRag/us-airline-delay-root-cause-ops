@@ -1,0 +1,10 @@
+check_name,failing_rows,base_rows,severity
+rows loaded,7074889,7074889,info
+"duplicate flight keys (date, carrier, flight no, origin, dest, sched dep)",0,7074889,fail
+flight date outside Nov 2025 - Oct 2026,0,7074889,fail
+cancelled flight without cancellation code,0,134970,fail
+operated flight without arrival delay,0,6918551,fail
+late arrival (15+) without cause minutes,1,1605754,warn
+late arrival where cause minutes differ from arrival delay by > 1 min,176,1605754,warn
+missing tail number,18619,7074889,warn
+missing tail number on operated flights,0,6918551,warn

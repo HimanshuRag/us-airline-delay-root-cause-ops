@@ -1,0 +1,21 @@
+origin,origin_city,scheduled_departures,d15_pct,cancel_pct,median_taxi_out_min
+ORD,"Chicago, IL",369304,27.32,2.84,25.0
+DEN,"Denver, CO",320700,25.05,0.78,17.0
+ATL,"Atlanta, GA",315268,22.2,1.87,15.0
+DFW,"Dallas/Fort Worth, TX",314763,29.52,2.49,17.0
+PHX,"Phoenix, AZ",199499,24.22,0.83,15.0
+LAX,"Los Angeles, CA",191125,21.21,0.97,16.0
+CLT,"Charlotte, NC",180621,25.86,2.06,18.0
+LAS,"Las Vegas, NV",170740,27.11,0.94,16.0
+SEA,"Seattle, WA",165322,21.89,0.86,20.0
+MCO,"Orlando, FL",159817,27.06,1.8,17.0
+SFO,"San Francisco, CA",150721,26.44,1.0,21.0
+BOS,"Boston, MA",145417,23.86,3.16,19.0
+DCA,"Washington, DC",142136,27.64,4.07,19.0
+LGA,"New York, NY",133858,25.33,4.95,22.0
+EWR,"Newark, NJ",121635,19.67,3.53,20.0
+DTW,"Detroit, MI",119573,22.17,2.02,16.0
+IAH,"Houston, TX",118898,21.2,1.1,18.0
+SLC,"Salt Lake City, UT",118238,16.2,0.77,16.0
+MSP,"Minneapolis, MN",115444,19.39,1.43,16.0
+MIA,"Miami, FL",111521,26.29,1.82,19.0

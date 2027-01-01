@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+outputs/*.duckdb
+outputs/*.duckdb.wal
+data/raw/*
+!data/raw/.gitkeep
+.env
+.env.*
+.DS_Store
+*.py[cod]

@@ -1,0 +1,2 @@
+population,baseline_d15_pct,target_d15_pct,relative_reduction_pct,alpha_two_sided,power,turns_per_arm,network_turns_per_day_in_population
+operated turns scheduled at <= 45 min,32.28,29.05,10.0,0.05,0.8,3202,4516.7

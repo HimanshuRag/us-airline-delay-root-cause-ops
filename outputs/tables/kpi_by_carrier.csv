@@ -1,0 +1,15 @@
+carrier,carrier_name,scheduled_flights,a14_pct,cancel_pct,carrier_cancel_pct,carrier_min_per_flight,late_aircraft_min_per_flight,carrier_plus_late_aircraft_share_pct
+WN,Southwest Airlines,1395047,74.32,0.95,0.23,3.86,7.06,79.68
+DL,Delta Air Lines,1041704,80.91,1.75,1.0,5.96,3.94,73.18
+AA,American Airlines,998020,74.15,2.08,0.17,7.42,10.6,81.12
+OO,SkyWest Airlines,860077,78.33,1.81,0.07,8.69,4.37,67.26
+UA,United Air Lines,840547,78.67,1.05,0.17,3.88,5.82,61.59
+YX,Republic Airways,366635,78.44,4.52,0.79,3.74,6.29,62.78
+AS,Alaska Airlines,327581,79.75,1.17,0.64,3.4,3.96,70.91
+MQ,Envoy Air,325601,81.13,2.21,0.03,2.85,6.05,65.59
+B6,JetBlue Airways,245947,71.62,3.59,0.92,6.0,9.92,73.08
+OH,PSA Airlines,245045,73.25,4.9,0.45,7.42,12.53,78.2
+F9,Frontier Airlines,217973,72.46,2.05,0.96,5.8,12.43,77.25
+G4,Allegiant Air,126786,73.59,0.79,0.14,7.21,9.16,70.34
+NK,Spirit Air Lines,70795,67.44,5.98,2.14,7.74,7.61,63.07
+HA,Hawaiian Airlines,13131,76.66,1.3,0.6,7.77,4.46,94.48

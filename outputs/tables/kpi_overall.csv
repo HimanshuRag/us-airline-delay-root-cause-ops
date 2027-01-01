@@ -1,0 +1,2 @@
+scheduled_flights,operated_flights,cancelled_flights,diverted_flights,carriers,origin_airports,a14_pct,schedule_reliability_pct,completion_factor_pct,d15_pct,delay_min_per_operated_flight,avg_arr_delay_when_late
+7074889,6918551,134970,21368,14,363,76.79,75.09,98.09,23.59,17.02,73.4
