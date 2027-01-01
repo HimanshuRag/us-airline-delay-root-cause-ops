@@ -1,0 +1,364 @@
+airport,city,scheduled_departures
+ABE,"Allentown/Bethlehem/Easton, PA",3627
+ABI,"Abilene, TX",2581
+ABQ,"Albuquerque, NM",24651
+ABR,"Aberdeen, SD",749
+ABY,"Albany, GA",98
+ACK,"Nantucket, MA",1805
+ACT,"Waco, TX",1075
+ACV,"Arcata/Eureka, CA",2308
+ACY,"Atlantic City, NJ",1561
+ADK,"Adak Island, AK",105
+ADQ,"Kodiak, AK",865
+AEX,"Alexandria, LA",1368
+AGS,"Augusta, GA",1941
+AKN,"King Salmon, AK",170
+ALB,"Albany, NY",13047
+ALO,"Waterloo, IA",619
+AMA,"Amarillo, TX",5017
+ANC,"Anchorage, AK",20212
+APN,"Alpena, MI",631
+ASE,"Aspen, CO",8328
+ATL,"Atlanta, GA",315268
+ATW,"Appleton, WI",7878
+ATY,"Watertown, SD",750
+AUS,"Austin, TX",90596
+AVL,"Asheville, NC",9817
+AVP,"Scranton/Wilkes-Barre, PA",1852
+AZA,"Phoenix, AZ",6345
+AZO,"Kalamazoo, MI",1955
+BDL,"Hartford, CT",21985
+BET,"Bethel, AK",723
+BFF,"Scottsbluff, NE",625
+BFL,"Bakersfield, CA",3070
+BGM,"Binghamton, NY",267
+BGR,"Bangor, ME",3855
+BHM,"Birmingham, AL",17112
+BIH,"Bishop, CA",402
+BIL,"Billings, MT",4474
+BIS,"Bismarck/Mandan, ND",3821
+BJI,"Bemidji, MN",728
+BLI,"Bellingham, WA",2154
+BLV,"Belleville, IL",1403
+BMI,"Bloomington/Normal, IL",1868
+BNA,"Nashville, TN",111340
+BOI,"Boise, ID",23881
+BOS,"Boston, MA",145417
+BPT,"Beaumont/Port Arthur, TX",724
+BQK,"Brunswick, GA",4
+BQN,"Aguadilla, PR",2319
+BRD,"Brainerd, MN",631
+BRO,"Brownsville, TX",1400
+BRW,"Barrow, AK",360
+BTM,"Butte, MT",726
+BTR,"Baton Rouge, LA",4512
+BTV,"Burlington, VT",6183
+BUF,"Buffalo, NY",20859
+BUR,"Burbank, CA",29829
+BWI,"Baltimore, MD",93288
+BZN,"Bozeman, MT",11684
+CAE,"Columbia, SC",5728
+CAK,"Akron, OH",5108
+CDC,"Cedar City, UT",629
+CDV,"Cordova, AK",724
+CHA,"Chattanooga, TN",5140
+CHO,"Charlottesville, VA",1835
+CHS,"Charleston, SC",24611
+CID,"Cedar Rapids/Iowa City, IA",8534
+CIU,"Sault Ste. Marie, MI",786
+CKB,"Clarksburg/Fairmont, WV",589
+CLD,"Carlsbad, CA",1852
+CLE,"Cleveland, OH",40904
+CLL,"College Station/Bryan, TX",1126
+CLT,"Charlotte, NC",180621
+CMH,"Columbus, OH",45015
+CMI,"Champaign/Urbana, IL",1799
+CMX,"Hancock/Houghton, MI",772
+CNY,"Moab, UT",76
+COD,"Cody, WY",956
+COS,"Colorado Springs, CO",13131
+COU,"Columbia, MO",3850
+CPR,"Casper, WY",2676
+CRP,"Corpus Christi, TX",4155
+CRW,"Charleston/Dunbar, WV",2544
+CSG,"Columbus, GA",26
+CVG,"Cincinnati, OH",34398
+CWA,"Mosinee, WI",1022
+CYS,"Cheyenne, WY",730
+DAB,"Daytona Beach, FL",3402
+DAL,"Dallas, TX",70284
+DAY,"Dayton, OH",7991
+DCA,"Washington, DC",142136
+DDC,"Dodge City, KS",626
+DEC,"Decatur, IL",626
+DEN,"Denver, CO",320700
+DFW,"Dallas/Fort Worth, TX",314763
+DHN,"Dothan, AL",22
+DIK,"Dickinson, ND",668
+DJT,"West Palm Beach/Palm Beach, FL",6209
+DLG,"Dillingham, AK",115
+DLH,"Duluth, MN",2555
+DRO,"Durango, CO",4705
+DSM,"Des Moines, IA",15555
+DTW,"Detroit, MI",119573
+DVL,"Devils Lake, ND",618
+EAR,"Kearney, NE",811
+EAU,"Eau Claire, WI",625
+ECP,"Panama City, FL",9913
+EGE,"Eagle, CO",3958
+EKO,"Elko, NV",579
+ELM,"Elmira/Corning, NY",1331
+ELP,"El Paso, TX",16483
+ERI,"Erie, PA",188
+ESC,"Escanaba, MI",629
+EUG,"Eugene, OR",9309
+EVV,"Evansville, IN",1952
+EWN,"New Bern/Morehead/Beaufort, NC",173
+EWR,"Newark, NJ",121635
+EYW,"Key West, FL",8458
+FAI,"Fairbanks, AK",4228
+FAR,"Fargo, ND",6932
+FAT,"Fresno, CA",13063
+FAY,"Fayetteville, NC",257
+FCA,"Kalispell, MT",4189
+FLG,"Flagstaff, AZ",1641
+FLL,"Fort Lauderdale, FL",91972
+FMN,"Farmington, NM",365
+FNT,"Flint, MI",3326
+FOD,"Fort Dodge, IA",665
+FSD,"Sioux Falls, SD",8362
+FSM,"Fort Smith, AR",1181
+FWA,"Fort Wayne, IN",5933
+GCC,"Gillette, WY",785
+GCK,"Garden City, KS",726
+GEG,"Spokane, WA",18378
+GFK,"Grand Forks, ND",1300
+GGG,"Longview, TX",710
+GJT,"Grand Junction, CO",4959
+GNV,"Gainesville, FL",2715
+GPT,"Gulfport/Biloxi, MS",2946
+GRB,"Green Bay, WI",5104
+GRI,"Grand Island, NE",943
+GRK,"Killeen, TX",1958
+GRR,"Grand Rapids, MI",19382
+GSO,"Greensboro/High Point, NC",9935
+GSP,"Greer, SC",14144
+GST,"Gustavus, AK",86
+GTF,"Great Falls, MT",2056
+GTR,"Columbus, MS",365
+GUC,"Gunnison, CO",1306
+GUF,"Gulf Shores, AL",859
+GUM,"Guam, TT",730
+HDN,"Hayden, CO",2417
+HEZ,"Natchez, MS",105
+HGR,"Hagerstown, MD",282
+HHH,"Hilton Head, SC",2447
+HIB,"Hibbing, MN",631
+HLN,"Helena, MT",1463
+HNL,"Honolulu, HI",58380
+HOB,"Hobbs, NM",566
+HOU,"Houston, TX",52943
+HPN,"White Plains, NY",10423
+HRL,"Harlingen/San Benito, TX",3955
+HSV,"Huntsville, AL",7989
+HTS,"Ashland, WV",421
+HYA,"Hyannis, MA",362
+HYS,"Hays, KS",588
+IAD,"Washington, DC",57769
+IAG,"Niagara Falls, NY",379
+IAH,"Houston, TX",118898
+ICT,"Wichita, KS",11615
+IDA,"Idaho Falls, ID",4998
+ILM,"Wilmington, NC",7520
+IMT,"Iron Mountain/Kingsfd, MI",728
+IND,"Indianapolis, IN",48708
+INL,"International Falls, MN",666
+ISP,"Islip, NY",5012
+ITO,"Hilo, HI",6665
+JAC,"Jackson, WY",6831
+JAN,"Jackson/Vicksburg, MS",5876
+JAX,"Jacksonville, FL",29612
+JFK,"New York, NY",101949
+JLN,"Joplin, MO",665
+JMS,"Jamestown, ND",602
+JNU,"Juneau, AK",4664
+JST,"Johnstown, PA",665
+KOA,"Kona, HI",16182
+KTN,"Ketchikan, AK",2385
+LAF,"Lafayette, IN",572
+LAN,"Lansing, MI",1765
+LAR,"Laramie, WY",626
+LAS,"Las Vegas, NV",170740
+LAW,"Lawton/Fort Sill, OK",1073
+LAX,"Los Angeles, CA",191125
+LBB,"Lubbock, TX",6568
+LBE,"Latrobe, PA",163
+LBF,"North Platte, NE",626
+LBL,"Liberal, KS",626
+LCH,"Lake Charles, LA",1034
+LCK,"Columbus, OH",1131
+LEX,"Lexington, KY",9330
+LFT,"Lafayette, LA",2346
+LGA,"New York, NY",133858
+LGB,"Long Beach, CA",14704
+LIH,"Lihue, HI",15990
+LIT,"Little Rock, AR",13447
+LNK,"Lincoln, NE",3604
+LNS,"Lancaster, PA",258
+LRD,"Laredo, TX",1649
+LSE,"La Crosse, WI",1199
+LWB,"Lewisburg, WV",479
+LWS,"Lewiston, ID",730
+LYH,"Lynchburg, VA",441
+MAF,"Midland/Odessa, TX",8817
+MBS,"Saginaw/Bay City/Midland, MI",1963
+MCI,"Kansas City, MO",50464
+MCO,"Orlando, FL",159817
+MCW,"Mason City, IA",626
+MDT,"Harrisburg, PA",6153
+MDW,"Chicago, IL",73763
+MEI,"Meridian, MS",626
+MEM,"Memphis, TN",24583
+MFE,"Mission/McAllen/Edinburg, TX",4992
+MFR,"Medford, OR",5711
+MGM,"Montgomery, AL",1779
+MGW,"Morgantown, WV",665
+MHK,"Manhattan/Ft. Riley, KS",1692
+MHT,"Manchester, NH",5969
+MIA,"Miami, FL",111521
+MKE,"Milwaukee, WI",29942
+MLB,"Melbourne, FL",2835
+MLI,"Moline, IL",4281
+MLU,"Monroe, LA",1198
+MOB,"Mobile, AL",2122
+MOT,"Minot, ND",2629
+MQT,"Marquette, MI",1377
+MRY,"Monterey, CA",4828
+MSN,"Madison, WI",14336
+MSO,"Missoula, MT",5287
+MSP,"Minneapolis, MN",115444
+MSY,"New Orleans, LA",47971
+MTJ,"Montrose/Delta, CO",2574
+MVY,"Martha's Vineyard, MA",1032
+MWA,"Marion/Herrin, IL",91
+MYR,"Myrtle Beach, SC",12004
+OAJ,"Jacksonville/Camp Lejeune, NC",1026
+OAK,"Oakland, CA",31030
+OGG,"Kahului, HI",25826
+OKC,"Oklahoma City, OK",23730
+OMA,"Omaha, NE",25675
+OME,"Nome, AK",373
+ONT,"Ontario, CA",25813
+ORD,"Chicago, IL",369304
+ORF,"Norfolk, VA",20159
+ORH,"Worcester, MA",803
+OTH,"North Bend/Coos Bay, OR",473
+OTZ,"Kotzebue, AK",360
+OWB,"Owensboro, KY",36
+PAE,"Everett, WA",1337
+PAH,"Paducah, KY",486
+PBG,"Plattsburgh, NY",397
+PBI,"West Palm Beach/Palm Beach, FL",25312
+PDX,"Portland, OR",65414
+PGD,"Punta Gorda, FL",7439
+PHF,"Newport News/Williamsburg, VA",3
+PHL,"Philadelphia, PA",103194
+PHX,"Phoenix, AZ",199499
+PIA,"Peoria, IL",5392
+PIB,"Hattiesburg/Laurel, MS",626
+PIE,"St. Petersburg, FL",8996
+PIH,"Pocatello, ID",513
+PIR,"Pierre, SD",654
+PIT,"Pittsburgh, PA",42577
+PLN,"Pellston, MI",857
+PNS,"Pensacola, FL",13677
+PPG,"Pago Pago, TT",74
+PQI,"Presque Isle/Houlton, ME",365
+PRC,"Prescott, AZ",1031
+PSC,"Pasco/Kennewick/Richland, WA",6158
+PSE,"Ponce, PR",724
+PSG,"Petersburg, AK",724
+PSM,"Portsmouth, NH",409
+PSP,"Palm Springs, CA",15034
+PVD,"Providence, RI",15590
+PVU,"Provo, UT",2713
+PWM,"Portland, ME",10943
+RAP,"Rapid City, SD",6056
+RDD,"Redding, CA",1770
+RDM,"Bend/Redmond, OR",6666
+RDU,"Raleigh/Durham, NC",55375
+RFD,"Rockford, IL",1002
+RHI,"Rhinelander, WI",824
+RIC,"Richmond, VA",19324
+RIW,"Riverton/Lander, WY",729
+RKS,"Rock Springs, WY",728
+RNO,"Reno, NV",21555
+ROA,"Roanoke, VA",2230
+ROC,"Rochester, NY",10510
+ROW,"Roswell, NM",1403
+RST,"Rochester, MN",1361
+RSW,"Fort Myers, FL",34688
+SAF,"Santa Fe, NM",4604
+SAN,"San Diego, CA",102944
+SAT,"San Antonio, TX",39658
+SAV,"Savannah, GA",18885
+SBA,"Santa Barbara, CA",8848
+SBN,"South Bend, IN",8188
+SBP,"San Luis Obispo, CA",4823
+SCC,"Deadhorse, AK",513
+SCE,"State College, PA",632
+SCK,"Stockton, CA",504
+SDF,"Louisville, KY",23163
+SEA,"Seattle, WA",165322
+SFB,"Sanford, FL",10217
+SFO,"San Francisco, CA",150721
+SGF,"Springfield, MO",8749
+SGU,"St. George, UT",4728
+SHD,"Staunton, VA",527
+SHR,"Sheridan, WY",766
+SHV,"Shreveport, LA",6261
+SIT,"Sitka, AK",1321
+SJC,"San Jose, CA",42924
+SJT,"San Angelo, TX",1089
+SJU,"San Juan, PR",35672
+SLC,"Salt Lake City, UT",118238
+SLN,"Salina, KS",1027
+SMF,"Sacramento, CA",56049
+SMX,"Santa Maria, CA",478
+SNA,"Santa Ana, CA",45254
+SPI,"Springfield, IL",829
+SPN,"Saipan, TT",365
+SPS,"Wichita Falls, TX",729
+SRQ,"Sarasota/Bradenton, FL",17410
+STC,"St. Cloud, MN",160
+STL,"St. Louis, MO",62516
+STS,"Santa Rosa, CA",6382
+STT,"Charlotte Amalie, VI",5446
+STX,"Christiansted, VI",1344
+SUN,"Sun Valley/Hailey/Ketchum, ID",2798
+SUX,"Sioux City, IA",905
+SWF,"Newburgh/Poughkeepsie, NY",596
+SWO,"Stillwater, OK",729
+SYR,"Syracuse, NY",10496
+TLH,"Tallahassee, FL",4775
+TOL,"Toledo, OH",446
+TPA,"Tampa, FL",76220
+TRI,"Bristol/Johnson City/Kingsport, TN",1534
+TTN,"Trenton, NJ",1057
+TUL,"Tulsa, OK",17995
+TUS,"Tucson, AZ",19629
+TVC,"Traverse City, MI",5851
+TWF,"Twin Falls, ID",864
+TXK,"Texarkana, AR",723
+TYR,"Tyler, TX",1069
+TYS,"Knoxville, TN",14176
+USA,"Concord, NC",693
+VCT,"Victoria, TX",643
+VPS,"Valparaiso, FL",11234
+VRB,"Vero Beach, FL",821
+WRG,"Wrangell, AK",724
+WYS,"West Yellowstone, MT",368
+XNA,"Fayetteville, AR",14863
+XWA,"Williston, ND",2176
+YAK,"Yakutat, AK",724
+YUM,"Yuma, AZ",1697
